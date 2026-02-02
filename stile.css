@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* body {
+    background-image: url(images/christmas.jpg);
+    background-size: cover;
+    background-position: center
+} */
+
+nav ul a:hover {
+    color: red;
+}
+
+.hero {
+    height: 500px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url(images/christmas.jpg);
+    background-size: cover;
+    background-position: center;
+    gap: 15px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 50px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 35px;
+}
+
+.hero a {
+    color: white;
+}
+
+.hero a:hover {
+    color: rgb(0, 0, 0);
+}
+
+.celebration {
+    padding: 20px 50px;  
+}
+
+.celebration h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.celebration__container {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+.celebration img {
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.celebration h2  {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+.celebration p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.gift {
+    padding: 20px 50px;  
+}
+
+.gifts h1 {
+    font-size: 35px;
+    margin-left: 50px;
+}
+
+.gift__container {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.gift img {
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.gift h2  {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.gift p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.gift button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #EA302B;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.contacts {
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.contacts ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.contacts h1 {
+    font-size: 35px;
+}
+.contacts i {
+    height: 40px;
+    width: 40px;
+    background-color:#EA302B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+}
+.contacts a {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    font-size: 20px;
+}
